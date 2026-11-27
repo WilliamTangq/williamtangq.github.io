@@ -2,6 +2,56 @@
 (()=>{
 "use strict";
 const galleries={
+  "marketatlas": [
+  {
+    "src": "https://williamtangq.github.io/MarketAtlas-Showcase/assets/command-center.png",
+    "title": "Integrated decision workspace",
+    "kind": "Actual system · historical mapped/modelled evidence",
+    "caption": "400 mapped supermarket objects; 76.78% modelled population coverage at 3 km. Map: © OpenStreetMap contributors · © CARTO."
+  },
+  {
+    "src": "https://williamtangq.github.io/MarketAtlas-Showcase/assets/regional-comparison.png",
+    "title": "Regional comparison",
+    "kind": "Actual system · historical mapped/modelled evidence",
+    "caption": "Kulai 82.31%, Kluang 68.02%, Johor Bahru 93.28% modelled coverage at 3 km. Data: OSM contributors · WorldPop · geoBoundaries."
+  },
+  {
+    "src": "https://williamtangq.github.io/MarketAtlas-Showcase/assets/site-screening.png",
+    "title": "Multi-industry site research",
+    "kind": "Actual system · historical mapped/modelled evidence",
+    "caption": "4,257 road representative points; 2,190 ranked and 20 shortlisted for supermarkets at 3 km. Research points, not available parcels. Data: OSM contributors · WorldPop."
+  },
+  {
+    "src": "https://williamtangq.github.io/MarketAtlas-Showcase/assets/case-footfall.png",
+    "title": "Retail performance diagnosis",
+    "kind": "Actual casebook · synthetic training data",
+    "caption": "Fictional stores: visits rose, conversion fell and sales declined by MYR 12,536. No employer or sensor data."
+  },
+  {
+    "src": "https://williamtangq.github.io/MarketAtlas-Showcase/assets/finance-base.png",
+    "title": "Financial scenario modelling",
+    "kind": "Actual system · illustrative assumptions",
+    "caption": "Base NPV approximately −MYR 1.45 million at 450 daily transactions. Not a forecast."
+  },
+  {
+    "src": "https://williamtangq.github.io/MarketAtlas-Showcase/assets/architecture.svg",
+    "title": "System architecture",
+    "kind": "Technical diagram",
+    "caption": "Local Python/SQLite workspace and separate PostgreSQL/PostGIS API pilot; public showcase is isolated."
+  },
+  {
+    "src": "https://williamtangq.github.io/MarketAtlas-Showcase/assets/erd.svg",
+    "title": "Entity relationship diagram",
+    "kind": "Technical diagram",
+    "caption": "Selected relational entities and relationships. Refer to the public technical documentation for scope."
+  },
+  {
+    "src": "https://williamtangq.github.io/MarketAtlas-Showcase/assets/data-flow.svg",
+    "title": "Data lineage",
+    "kind": "Technical diagram",
+    "caption": "Source acquisition, validation, spatial modelling, review and delivery."
+  }
+],
   "agencia": [
     {
       "src": "assets/work/agencia/getting-started.webp",

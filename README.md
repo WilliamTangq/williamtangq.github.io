@@ -2,7 +2,13 @@
 
 Public portfolio: https://williamtangq.github.io/
 
-A static, responsive portfolio focused on early-career Business / Systems Analyst roles. Four featured cases connect client onboarding, decision modelling, UX research and enterprise systems; six supporting cases cover healthcare, prototypes, text analytics, governance and SQL.
+A static, responsive portfolio focused on early-career Business / Systems Analyst roles. Five featured cases connect geospatial business intelligence, client onboarding, decision modelling, UX research and enterprise systems; six supporting cases cover healthcare, prototypes, text analytics, governance and SQL.
+
+## Featured independent project — MarketAtlas Intelligence
+
+[Case study](case-marketatlas.html) · [Public product showcase](https://williamtangq.github.io/MarketAtlas-Showcase/) · [Product demonstration](https://williamtangq.github.io/MarketAtlas-Showcase/#product-demo) · [Technical documentation](https://github.com/WilliamTangq/MarketAtlas-Showcase/blob/main/TECHNICAL.md)
+
+The portfolio links to existing public showcase assets rather than copying the private implementation, databases or video. Historical mapped/modelled evidence, synthetic retail data and illustrative financial assumptions remain separately labelled. Data/map rights and attribution still apply.
 
 ## Evidence policy
 
