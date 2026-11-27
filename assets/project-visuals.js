@@ -61,7 +61,7 @@ const galleries={
     },
     {
       "src": "assets/work/agencia/team-showcase.webp",
-      "title": "Team 188 project showcase",
+      "title": "Team project showcase",
       "kind": "Original event photo · 29 October 2026",
       "caption": "The team presented Agencia Change Engine at the showcase. The display lists William Tan as Business Analyst. This photo documents the team presentation."
     },
