@@ -1,3 +1,4 @@
+@import url("site-continuity.css");
 /* Portfolio 2026: typography, evidence and distinct project illustrations. */
 .about-facts>div:only-child{grid-column:1/-1}
 :root{--paper:#f8f9fb;--white:#fff;--ink:#172338;--muted:#5d6878;--line:#dfe4ec;--blue:#225cc7;--blue-light:#edf3ff;--max:1160px}
