@@ -2,7 +2,7 @@
 
 Public portfolio: https://williamtangq.github.io/
 
-A static, responsive portfolio focused on early-career Business / Systems Analyst roles. Five featured cases connect geospatial business intelligence, client onboarding, decision modelling, UX research and enterprise systems; six supporting cases cover healthcare, prototypes, text analytics, governance and SQL.
+A static, responsive portfolio for AI-enabled Business & Systems Analyst roles, with 13 project cases and a separate commercial operations experience page. Featured projects cover industry client onboarding, healthcare business analysis, geospatial decision intelligence and AI-assisted travel document automation; supporting cases explain analytical, systems and governance work.
 
 ## Featured independent project — MarketAtlas Intelligence
 
