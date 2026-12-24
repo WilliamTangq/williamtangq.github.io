@@ -2,6 +2,47 @@
 (()=>{
 "use strict";
 const galleries={
+"healthfirst": [
+  {
+    "src": "assets/work/project-evidence/healthfirst-overview.webp",
+    "title": "Hospital performance and proposed improvement",
+    "kind": "Portfolio illustration · simulated course data",
+    "caption": "Grade 60/60; baseline wait 41.48 minutes, proposed target 33.18 minutes (20% reduction). The target is not an achieved outcome."
+  },
+  {
+    "src": "assets/work/project-evidence/healthfirst-workflow.webp",
+    "title": "As-Is and To-Be appointment workflow",
+    "kind": "Portfolio illustration · proposed process",
+    "caption": "Manual availability checks compared with the proposed automated booking, validation and notification process."
+  },
+  {
+    "src": "assets/work/project-evidence/healthfirst-traceability.webp",
+    "title": "Selected requirement traceability",
+    "kind": "Portfolio illustration · proposed acceptance checks",
+    "caption": "Three example relationships connect business needs, requirements and acceptance checks in the simulated healthcare case."
+  }
+],
+"travel": [
+  {
+    "src": "assets/work/project-evidence/travel-overview.webp",
+    "title": "Travel document automation workflow",
+    "kind": "Portfolio illustration · independent project",
+    "caption": "Illustrative workflow: import, extract, validate, review or flag. Human oversight remains explicit."
+  },
+  {
+    "src": "assets/work/project-evidence/travel-fields.webp",
+    "title": "Data standardisation",
+    "kind": "Portfolio illustration · schematic fields",
+    "caption": "Field categories are mapped from variable source documents into a structured record. No personal or supplier data is shown."
+  },
+  {
+    "src": "assets/work/project-evidence/travel-exceptions.webp",
+    "title": "Validation and exception handling",
+    "kind": "Portfolio illustration · quality assurance schematic",
+    "caption": "A validation decision directs verified fields towards review/export and ambiguous records towards manual review."
+  }
+],
+
   "marketatlas": [
   {
     "src": "https://williamtangq.github.io/MarketAtlas-Showcase/assets/command-center.png",
